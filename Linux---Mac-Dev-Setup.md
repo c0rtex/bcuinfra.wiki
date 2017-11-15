@@ -79,7 +79,6 @@ chmod -R 777 htdocs/content/uploads
 php -S localhost:8000 -t htdocs
 ```
 
-Visit website! (it might take a few seconds to load the first time)
-http://localhost:8000/
+Visit website! http://localhost:8000/ (it might take a few seconds to load the first time)
 
-Congratulations! You now have your local environment set up.
+** Congratulations! You now have your dev environment set up. **
