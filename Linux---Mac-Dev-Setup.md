@@ -6,7 +6,8 @@ This document describes how I set up my developer environment on Linux. The step
 
 The following files must be provided by Leviathan Technology before proceeding with the installation:
 
-* db.sql.gz 
+* **db.sql.gz**: Database backup.
+* **uploads.tar.gz**: "uploads" folder. Contains all assets uploaded by content editors. 
 
 ## Installation
 
