@@ -8,16 +8,24 @@ $ git clone git@git.assembla.com:bcuinfra.2.git
 ```
 
 * Switch to the "develop" branch   
-```$ git checkout develop```
+```
+$ git checkout develop
+```
 
 * Unzip database backup   
-```$ gunzip bcupldesign.sql.gz```
+```
+$ gunzip bcupldesign.sql.gz
+```
 
 * Import the sql file provided into MySQL   
-```$ mysql -uUSER -pPASS DB_NAME < db.sql```
+```
+$ mysql -uUSER -pPASS DB_NAME < db.sql
+```
 
 * Install dependencies   
-```$ composer install```
+```
+$ composer install
+```
 
 * Update .env file with your local settings (credentials)
 ```
@@ -30,3 +38,48 @@ DB_HOST=127.0.0.1
 WP_HOME=http://localhost:8000
 WP_SITEURL=http://localhost:8000/cms
 ```
+
+* Find your hostname   
+```
+$ hostname
+medusa
+```
+
+* Register your hostname as a local environment
+```
+$ vim config/environment.php
+
+<?php
+
+/*----------------------------------------------------*/
+// Define your environments
+/*----------------------------------------------------*/
+return [
+
+    'local'         =>  ['local','Rustams-MacBook-Pro.local','ncoa.dev','medusa'],
+    'production'    => 'ncoa.dev'
+
+];
+```
+
+* Create storage/views folders   
+```
+mkdir -p storage/views
+chmod -R 777 storage
+```
+
+* Extract the "uploads" folder provided
+```
+tar xvzf uploads.tar.gz -C htdocs/content/
+chmod -R 777 htdocs/content/uploads
+```
+
+* Start PHP server
+```
+php -S localhost:8000 -t htdocs
+```
+
+Visit website! (it might take a few seconds to load the first time)
+http://localhost:8000/
+
+Congratulations! You now have your local environment set up.
