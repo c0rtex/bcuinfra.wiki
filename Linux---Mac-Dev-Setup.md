@@ -22,7 +22,8 @@ $ cd bcuinfra.2
 $ git checkout develop
 ```
 
-* **TEMPORARY**: Revert /htdocs/cms/ folder
+* **TEMPORARY**: Revert /htdocs/cms/ folder   
+_Composer overwrites our version of Themosis framework and therefore the cms folder needs to be reverted. This step won't be needed anymore once we upgrade the framework._
 ```
 git checkout -- htdocs/cms/
 ```
