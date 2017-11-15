@@ -22,6 +22,11 @@ $ cd bcuinfra.2
 $ git checkout develop
 ```
 
+* **TEMPORARY**: Revert /htdocs/cms/ folder
+```
+git checkout -- htdocs/cms/
+```
+
 * Unzip database backup and import sql file into MySQL    
 ```
 $ gunzip db.sql.gz
