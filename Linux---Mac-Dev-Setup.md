@@ -70,19 +70,19 @@ return [
 
 * Create storage/views folders   
 ```
-mkdir -p storage/views
-chmod -R 777 storage
+$ mkdir -p storage/views
+$ chmod -R 777 storage
 ```
 
 * Extract the "uploads" folder provided
 ```
-tar xvzf uploads.tar.gz -C htdocs/content/
-chmod -R 777 htdocs/content/uploads
+$ tar xvzf uploads.tar.gz -C htdocs/content/
+$ chmod -R 777 htdocs/content/uploads
 ```
 
 * Start PHP server
 ```
-php -S localhost:8000 -t htdocs
+$ php -S localhost:8000 -t htdocs
 ```
 
 Visit website! http://localhost:8000/ (it might take a few seconds to load the first time)
