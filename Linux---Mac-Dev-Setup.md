@@ -2,6 +2,14 @@
 
 This document describes how I set up my developer environment on Linux. The steps outlined in this document should work on Mac OS X as well.
 
+## Prerequisites
+
+The following files must be provided by Leviathan Technology before proceeding with the installation:
+
+* db.sql.gz 
+
+## Installation
+
 * Clone repository   
 ```
 $ git clone git@git.assembla.com:bcuinfra.2.git
@@ -12,13 +20,9 @@ $ git clone git@git.assembla.com:bcuinfra.2.git
 $ git checkout develop
 ```
 
-* Unzip database backup   
+* Unzip database backup and import sql file into MySQL    
 ```
-$ gunzip bcupldesign.sql.gz
-```
-
-* Import the sql file provided into MySQL   
-```
+$ gunzip db.sql.gz
 $ mysql -uUSER -pPASS DB_NAME < db.sql
 ```
 
