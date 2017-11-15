@@ -14,6 +14,7 @@ The following files must be provided by Leviathan Technology before proceeding w
 * Clone repository   
 ```
 $ git clone git@git.assembla.com:bcuinfra.2.git
+$ cd bcuinfra.2
 ```
 
 * Switch to the "develop" branch   
