@@ -13,8 +13,8 @@ The following files must be provided by Leviathan Technology before proceeding w
 
 * Clone repository   
 ```
-$ git clone git@git.assembla.com:bcuinfra.2.git
-$ cd bcuinfra.2
+$ git clone https://git.benefitscheckup.org/bcu/bcu.git
+$ cd bcu
 ```
 
 * Switch to the "develop" branch   
@@ -33,11 +33,7 @@ $ mysql -uUSER -pPASS DB_NAME < db.sql
 $ composer install
 ```
 
-* **TEMPORARY**: Revert /htdocs/cms/ folder   
-_Composer overwrites our version of Themosis framework and therefore the cms folder needs to be reverted. This step won't be needed anymore once we upgrade the framework._
-```
-git checkout -- htdocs/cms/
-```
+* **OPTIONAL**: _Composer overwrites our version of Themosis framework causing that when you run 'git status' a list of changed files appear. To fix this issue run 'git add .' in the main directory._
 
 * Update .env file with your local settings (credentials)
 ```
